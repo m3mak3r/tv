@@ -582,8 +582,6 @@ https://primaset.servizistreaming.it/hls/streamingcanale1.m3u8
 https://msh0232.stream.seeweb.it/live/stream00.sdp/master.m3u8
 #EXTINF:0 group-title="Napoli",Vintage TV
 https://64b16f23efbee.streamlock.net/hit24tv/hit24tv/playlist.m3u8
-#EXTINF:0,Antenna Sicilia
-https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8
 #EXTINF:0 group-title="Napoli",Canale 82
 https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eBmnWbRkKKsu3nqabm9GlX02JOj3CDNXzodJMDEN2dk3/a_ajraqwugiagc.m3u8
 #EXTINF:0 group-title="Napoli",TV Luna
@@ -596,6 +594,8 @@ https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8
 https://64b16f23efbee.streamlock.net/teleambiente3/teleambiente3/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Sulmona
 https://5926fc9c7c5b2.streamlock.net/9114/9114/playlist.m3u8
+#EXTINF:0 group-title="Napoli",Antenna Sicilia
+https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8
 #EXTINF:0 group-title="Sky",Max Sport 1
 http://77.85.236.219:6061/play/MAX_Sport_1_HD/index.m3u8
 #EXTINF:0 group-title="Sky",Max Sport 2
@@ -726,6 +726,8 @@ https://streamcdnr9-7640f9b3494e4d1fb307f886e3b60402.msvdn.net/live/S41081260/oh
 https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/chunklist_w143200329.m3u8
 #EXTINF:0 group-title="Napoli",RTN Napoli
 https://rst2.saiuzwebnetwork.it:8081/saiuz-2/index.m3u8
+#EXTINF:0 group-title="Napoli",3bMeteo
+https://amg22086-amg22086c1-samsung-it-7477.playouts.now.amagi.tv/playlist/amg22086-ixmedia-3bmeteo-samsungit/playlist.m3u8
 #EXTINF:0 group-title="Sky",Milan TV
 http://102.129.186.182:81/milan/index.m3u8
 #EXTINF:0 group-title="Sky",Inter TV
