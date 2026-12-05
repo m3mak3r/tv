@@ -734,3 +734,5 @@ http://102.129.186.182:81/cacciapesca/index.m3u8
 http://102.129.186.182:81/pescacaccia/index.m3u8
 #EXTINF:0,Milanow
 https://ce1dae8cbf60493d91a7231f4400efe0.msvdn.net/live/S88452730/HfL8SdC2mggI/playlist.m3u8
+#EXTINF:0 group-title="test",telenorba
+https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/telenorba/master.m3u8
