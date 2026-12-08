@@ -723,7 +723,9 @@ https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/chunklist_w143200329.
 #EXTINF:0 group-title="Napoli",RTN Napoli
 https://rst2.saiuzwebnetwork.it:8081/saiuz-2/index.m3u8
 #EXTINF:0 group-title="Napoli",INTV
-https://stream10.xdevel.com/video0s979073-3290/stream/playlist.m3u8?
+https://stream10.xdevel.com/video0s979073-3290/stream/playlist.m3u8
+#EXTINF:0 group-title="Napoli",AquariousTV
+https://stream10.xdevel.com/video0s979198-3366/stream/playlist.m3u8
 #EXTINF:0 group-title="Sky",Milan TV
 http://102.129.186.182:81/milan/index.m3u8
 #EXTINF:0 group-title="Sky",Inter TV
