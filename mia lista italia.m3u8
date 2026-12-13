@@ -570,9 +570,8 @@ https://rst2.saiuzwebnetwork.it:8081/campiflegreitv/index.m3u8
 https://primaset.servizistreaming.it/hls/streamingcanale3.m3u8
 #EXTINF:0 group-title="Napoli",Bella Radio TV
 https://server.bellaradio.it:1443/live/bellaradiotv/playlist.m3u8
-#EXTINF:0 group-title="Napoli",Floridia TV
-https://stream1.wired-shop.com/live_basic/floridiatv.m3u8
-#EXTINF:0 group-title="Napoli",Set TV
+#EXTINF:0 group-title="Napoli",TeleOne 16
+https://648026e87a75e.streamlock.net/teleone/teleone/playlist.m3u8#EXTINF:0 group-title="Napoli",Set TV
 https://stream1.aswifi.it/settv/live/index.m3u8
 #EXTINF:0 group-title="Napoli",Lira TV
 https://streamcdnr7-a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8
