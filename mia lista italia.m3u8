@@ -450,6 +450,8 @@ https://183.giatvcdn.com/ssh101/ssh101/rpnlive/playlist.m3u8
 https://load-balancer.azotosolutions.com/cdnedge35/potenza12/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Canale 8
 https://canale8.zappr.stream/live/main-204747824658.m3u8
+#EXTINF:0 group-title="Napoli",Sky Sport 24
+https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11222/skysportweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
 #EXTINF:0 group-title="Napoli",it channel
 https://stream10.xdevel.com/video1s978704-2979/stream/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Taurianova TV
@@ -723,8 +725,6 @@ https://rst2.saiuzwebnetwork.it:8081/saiuz-2/index.m3u8
 https://stream10.xdevel.com/video0s979073-3290/stream/playlist.m3u8
 #EXTINF:0 group-title="Napoli",AquariousTV
 https://stream10.xdevel.com/video0s979198-3366/stream/playlist.m3u8
-#EXTINF:0 group-title="Napoli",Sky Sport 24
-https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11222/skysportweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
 #EXTINF:0 group-title="Sky",Milan TV
 http://102.129.186.182:81/milan/index.m3u8
 #EXTINF:0 group-title="Sky",Inter TV
