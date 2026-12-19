@@ -464,8 +464,12 @@ https://teleclubitalia.iostream.it/teleclubitalia.m3u8
 https://diretta.arcapuglia.it:8080/live/partenope/index.m3u8
 #EXTINF:0 group-title="Napoli",Sport Channel 214
 https://5dcabf026b188.streamlock.net/SPORTCHANNEL214/livestream/playlist.m3u8
-#EXTINF:0 group-title="Napoli",telelombardia
-https://vercel-api.zappr.stream/api?https://telelombardia.video/video/viewlivestreaming?rel=66074&cntr=0
+#EXTINF:0 group-title="Napoli",Telelombardia
+https://streamcdnm15-cb0b3a0b3ff844c895cb6b3b3857d250.msvdn.net/live/S63717959/byRasW9zKG7M/master.m3u8
+#EXTINF:0 group-title="Napoli",Antenna 3
+https://streamcdnm15-69d13b8719f84a4ab08d78fb55835c83.msvdn.net/live/S18560563/efjhfc0brANp/master.m3u8
+#EXTINF:0 group-title="Napoli",Milanow
+https://streamcdng18-4d8f8670a1d64cfeb09f6badc720133f.msvdn.net/live/S12411420/04D5839Y75DK/master.m3u8
 #EXTINF:0 group-title="Napoli",RTP Sicilia
 https://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8
 #EXTINF:0 group-title="Napoli",TVA Campania
