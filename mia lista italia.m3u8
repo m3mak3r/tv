@@ -729,8 +729,6 @@ https://rst2.saiuzwebnetwork.it:8081/saiuz-2/index.m3u8
 https://stream10.xdevel.com/video0s979073-3290/stream/playlist.m3u8
 #EXTINF:0 group-title="Napoli",AquariousTV
 https://stream10.xdevel.com/video0s979198-3366/stream/playlist.m3u8
-#EXTINF:0 group-title="Napoli",televomero
-https://stream2.xdevel.com/video0s100-23/stream/chunks.m3u8?nimblesessionid=305005601&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiAxOjE3OjA5IFBNJmhhc2hfdmFsdWU9V2krZldscDJKWDZUeDBBMGYrTitWdz09JnZhbGlkbWludXRlcz0yMA==
 #EXTINF:0 group-title="Sky",Milan TV
 http://102.129.186.182:81/milan/index.m3u8
 #EXTINF:0 group-title="Sky",Inter TV
