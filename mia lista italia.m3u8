@@ -232,19 +232,20 @@ https://dash4.antik.sk/live/test_bbc_world/playlist.m3u8
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 #EXTINF:0 group-title="News",CNN Int
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
-#EXTINF:0 group-title="Vari",SI SoloCalcio
-https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="News",Fox News
+#EXTVLCOPT:http-referrer=https://usnewson.com
+https://p14.usnlive.com/stream/foxnews.m3u8
+#EXTINF:0 group-title="News",TVE 24h
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr_720.m3u8
 #EXTINF:0 group-title="Sky",Sky Sport 24
 https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11222/skysportweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
 #EXTINF:0 group-title="Svizzera",teleticino
 https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
-#EXTINF:0 group-title="Spagna",TVE 24h
-https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr_720.m3u8
 #EXTINF:0 group-title="Sky",Eurosport 1
 http://edge02.cdn.omxx.net/live/it/it/unit/eurosport-1/index.m3u8
-#EXTINF:0 group-title="Spagna",TVE La2
-https://rtve01p.origin.c21livecloud.com/live-origin/la2hd-hls/master.m3u8
-#EXTINF:0 group-title="Spagna",TVE tdp
+#EXTINF:0 group-title="Vari",SI SoloCalcio
+https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+#EXTINF:0,TVE tdp
 https://rtve01p.origin.c21livecloud.com/live-origin/tdp-hls/master.m3u8
 #EXTINF:0 group-title="Vari",BBC Earth
 https://amg00793-amg00793c23-samsung-it-4780.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthitaly-samsungit/playlist.m3u8
