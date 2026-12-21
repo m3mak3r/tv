@@ -614,6 +614,16 @@ http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
 #EXTINF:0 group-title="Sky",Sky Arte
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
+#EXTINF:0 group-title="Sky",Sky Sport Uno
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+#EXTINF:0 group-title="Sky",Sky Sport Calcio
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-calcio/index.m3u8
+#EXTINF:0 group-title="Sky",Futbol RU 1 (Serie A)
+http://212.42.102.51:802/play/matchfutbol1hd
+#EXTINF:0 group-title="Sky",Futbol RU 2
+http://212.42.102.51:802/play/matchfutbol2hd
+#EXTINF:0 group-title="Sky",Futbol RU 3
+http://212.42.102.51:802/play/matchfutbol3hd
 #EXTINF:0 group-title="Sky",Max Sport 1
 http://77.85.236.219:6061/play/MAX_Sport_1_HD/index.m3u8
 #EXTINF:0 group-title="Sky",Max Sport 2
