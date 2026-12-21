@@ -447,8 +447,8 @@ https://183.giatvcdn.com/ssh101/ssh101/rpnlive/playlist.m3u8
 https://load-balancer.azotosolutions.com/cdnedge35/potenza12/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Canale 8
 https://canale8.zappr.stream/live/main-204747824658.m3u8
-#EXTINF:0 group-title="Napoli",Sky Sport 24
-https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11222/skysportweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
+#EXTINF:0 group-title="Napoli",Sky Cinema Comedy
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
 #EXTINF:0 group-title="Napoli",it channel
 https://stream10.xdevel.com/video1s978704-2979/stream/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Taurianova TV
