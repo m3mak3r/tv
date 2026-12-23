@@ -443,8 +443,8 @@ https://streamcdnm4-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4g
 https://rst1.saiuzwebnetwork.it:8081/reteitalia/index.m3u8
 #EXTINF:0 group-title="Napoli",Power Napoli TV
 https://183.giatvcdn.com/ssh101/ssh101/rpnlive/playlist.m3u8
-#EXTINF:0 group-title="Napoli",TV Luna
-https://load-balancer.azotosolutions.com/cdnedge35/potenza12/playlist.m3u8
+#EXTINF:0 group-title="Napoli",Teleluna
+https://diretta.arcapuglia.it:8080/live/teleluna/index.m3u8
 #EXTINF:0 group-title="Napoli",Canale 8
 https://canale8.zappr.stream/live/main-204747824658.m3u8
 #EXTINF:0 group-title="Napoli",Sky Cinema Comedy
@@ -453,14 +453,14 @@ http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
 https://stream10.xdevel.com/video1s978704-2979/stream/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Taurianova TV
 https://5f22d76e220e1.streamlock.net/taurianovatv/taurianovatv/playlist.m3u8
-#EXTINF:0 group-title="Napoli",Teleluna
-https://diretta.arcapuglia.it:8080/live/teleluna/index.m3u8
 #EXTINF:0 group-title="Napoli",Teleclub Italia
 https://teleclubitalia.iostream.it/teleclubitalia.m3u8
 #EXTINF:0 group-title="Napoli",Partenope TV
 https://diretta.arcapuglia.it:8080/live/partenope/index.m3u8
 #EXTINF:0 group-title="Napoli",Sport Channel 214
 https://5dcabf026b188.streamlock.net/SPORTCHANNEL214/livestream/playlist.m3u8
+#EXTINF:0 group-title="Napoli",TV Luna
+https://load-balancer.azotosolutions.com/cdnedge35/potenza12/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Telelombardia
 https://streamcdnm15-cb0b3a0b3ff844c895cb6b3b3857d250.msvdn.net/live/S63717959/byRasW9zKG7M/master.m3u8
 #EXTINF:0 group-title="Napoli",Antenna 3
