@@ -467,6 +467,10 @@ https://streamcdnm15-cb0b3a0b3ff844c895cb6b3b3857d250.msvdn.net/live/S63717959/b
 https://streamcdnm15-69d13b8719f84a4ab08d78fb55835c83.msvdn.net/live/S18560563/efjhfc0brANp/master.m3u8
 #EXTINF:0 group-title="Napoli",Milanow
 https://streamcdng18-4d8f8670a1d64cfeb09f6badc720133f.msvdn.net/live/S12411420/04D5839Y75DK/master.m3u8
+#EXTINF:0 group-title="Napoli",Canale 21
+https://ch21napoli-cdn.encoders.immergo.tv/1/streamPlaylist.m3u8
+#EXTINF:0 group-title="Napoli",Canale 21 Extra
+https://ch21extra-cdn.encoders.immergo.tv/1/streamPlaylist.m3u8
 #EXTINF:0 group-title="Napoli",RTP Sicilia
 https://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8
 #EXTINF:0 group-title="Napoli",TVA Campania
@@ -477,10 +481,6 @@ https://host1.momentotv.live:28443/hls/napoletaninelmondo/0_1/index.m3u8
 https://playerssl.telemia.tv/fileadmin/hls/PianaTV/pianatv_mediachunks.m3u8
 #EXTINF:0 group-title="Napoli",Prima TV Napoli
 https://57068da1deb21.streamlock.net/primatvnapoli/primatvnapoli/playlist.m3u8
-#EXTINF:0 group-title="Napoli",Canale 21
-https://ch21napoli-cdn.encoders.immergo.tv/1/streamPlaylist.m3u8
-#EXTINF:0 group-title="Napoli",Canale 21 Extra
-https://ch21extra-cdn.encoders.immergo.tv/1/streamPlaylist.m3u8
 #EXTINF:0 group-title="Napoli",Capri Events
 https://host2.hbbtv.me:28443/hls/caprievents/index.m3u8
 #EXTINF:0 group-title="Napoli",Yara TV
@@ -527,22 +527,8 @@ https://64b16f23efbee.streamlock.net/westsicilytv/westsicilytv/playlist.m3u8
 http://uk4.streamingpulse.com:1935/TeleabruzzoTV/TeleabruzzoTV/playlist.m3u8
 #EXTINF:0,Radio Londra
 https://rst6.saiuzwebnetwork.it:3208/hybrid/play.m3u8
-#EXTINF:0 group-title="Napoli",Radio Marte
-https://router.xdevel.com/video0s975753-750/stream/playlist.m3u8
-#EXTINF:0 group-title="Napoli",Studio 54 Network
-https://stream10.xdevel.com/video0s977557-2096/stream/playlist_dvr.m3u8
-#EXTINF:0 group-title="Regionali",Telelombardia
-https://vercel-api.zappr.stream/api?https://telelombardia.video/video/viewlivestreaming?rel=66074&cntr=0
-#EXTINF:0 group-title="Regionali",Antenna 3
-https://vercel-api.zappr.stream/api?https://telelombardia.video/video/viewlivestreaming?rel=66075&cntr=0
-#EXTINF:0 group-title="Regionali",Milanow
-https://vercel-api.zappr.stream/api?https://telelombardia.video/video/viewlivestreaming?rel=66076&cntr=0
-#EXTINF:0,Studio 54
-https://stream10.xdevel.com/video0s977557-2096/stream/playlist_dvr.m3u8
 #EXTINF:0,radio web primavera
 https://rst1.saiuzwebnetwork.it:8081/radiowebprimavera/index.m3u8
-#EXTINF:0 group-title="Napoli",Kiss Kiss Napoli
-https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
 #EXTINF:0 group-title="VM18",diva futura
 https://host1.momentotv.live:29443/divafutura/divafutura/index.m3u8
 #EXTINF:0 group-title="VM18",sex factor
@@ -555,6 +541,12 @@ https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playli
 https://5f22d76e220e1.streamlock.net/mediasud/mediasud/playlist.m3u8
 #EXTINF:0 group-title="Napoli",TV Romantica
 https://stream10.xdevel.com/video0s977363-1901/stream/playlist.m3u8
+#EXTINF:0 group-title="Napoli",Radio Marte
+https://router.xdevel.com/video0s975753-750/stream/playlist.m3u8
+#EXTINF:0 group-title="Napoli",Studio 54 Network
+https://stream10.xdevel.com/video0s977557-2096/stream/playlist_dvr.m3u8
+#EXTINF:0 group-title="Napoli",Kiss Kiss Napoli
+https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Canale 10
 https://nrvideo1.newradio.it:1936/desxcerbht/desxcerbht/master.m3u8
 #EXTINF:0 group-title="Napoli",Canale 16
@@ -573,9 +565,10 @@ https://rst2.saiuzwebnetwork.it:8081/campiflegreitv/index.m3u8
 https://primaset.servizistreaming.it/hls/streamingcanale3.m3u8
 #EXTINF:0 group-title="Napoli",Bella Radio TV
 https://server.bellaradio.it:1443/live/bellaradiotv/playlist.m3u8
+#EXTINF:0 group-title="Napoli",SET TV
+https://stream1.aswifi.it/settv/live/index.m3u8
 #EXTINF:0 group-title="Napoli",TeleOne 16
 https://648026e87a75e.streamlock.net/teleone/teleone/playlist.m3u8#EXTINF:0 group-title="Napoli",Set TV
-https://stream1.aswifi.it/settv/live/index.m3u8
 #EXTINF:0 group-title="Napoli",Lira TV
 https://streamcdnr7-a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8
 #EXTINF:0 group-title="Napoli",M'informo TV
@@ -586,8 +579,6 @@ https://primaset.servizistreaming.it/hls/streamingcanale1.m3u8
 https://msh0232.stream.seeweb.it/live/stream00.sdp/master.m3u8
 #EXTINF:0 group-title="Napoli",Vintage TV
 https://64b16f23efbee.streamlock.net/hit24tv/hit24tv/playlist.m3u8
-#EXTINF:0 group-title="Napoli",Canale 82
-https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eBmnWbRkKKsu3nqabm9GlX02JOj3CDNXzodJMDEN2dk3/a_ajraqwugiagc.m3u8
 #EXTINF:0 group-title="Napoli",tv rnm2
 https://rtmp.streams.ovh:8081/radionapoliemme-1/index.m3u8
 #EXTINF:0 group-title="Napoli",Telecentro
@@ -596,6 +587,8 @@ https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8
 https://64b16f23efbee.streamlock.net/teleambiente3/teleambiente3/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Sulmona
 https://5926fc9c7c5b2.streamlock.net/9114/9114/playlist.m3u8
+#EXTINF:0 group-title="Napoli",RTN Napoli
+https://rst2.saiuzwebnetwork.it:8081/saiuz-2/index.m3u8
 #EXTINF:0 group-title="Sky",Sky Cinema Uno
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-uno/index.m3u8
 #EXTINF:0 group-title="Sky",Sky Cinema Stories
@@ -670,12 +663,12 @@ https://amg00793-amg00793c23-samsung-it-4780.playouts.now.amagi.tv/playlist/amg0
 https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcdramaitaly-rakutenit/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Italia2 Napoli
 https://59d7d6f47d7fc.streamlock.net/italia2/italia2/chunklist_w827657161.m3u8
-#EXTINF:0 group-title="Napoli",87 TV
-https://www.87tv.it/hls/vmix/720p/index.m3u8
 #EXTINF:0 group-title="Napoli",7Gold Telepadova
 http://84.22.55.2:8032/play/s364
 #EXTINF:0 group-title="Napoli",LaccoAmenoTV
 https://rst5.saiuzwebnetwork.it:3528/hybrid/play.m3u8
+#EXTINF:0 group-title="Napoli",Canale 82
+https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eBmnWbRkKKsu3nqabm9GlX02JOj3CDNXzodJMDEN2dk3/a_ajraqwugiagc.m3u8
 #EXTINF:0 group-title="Napoli",Comedy Central
 http://102.129.186.182:81/comedy/index.m3u8
 #EXTINF:0 group-title="Napoli",RETE 7
@@ -684,6 +677,8 @@ https://stream.ets-sistemi.it:2020/hls/rete7-live/rete7-live.m3u8
 https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u
 #EXTINF:0 group-title="Napoli",Rai Radio 2 202
 https://visualradiodue3-live.akamaized.net/hls/live/2034078/visualradiodue3/visualradiodue3/playlist.m3u8
+#EXTINF:0 group-title="Napoli",87 TV
+https://www.87tv.it/hls/vmix/720p/index.m3u8
 #EXTINF:0 group-title="Napoli",TV7 News
 http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8?fluxustv.m3u8
 #EXTINF:0 group-title="Napoli",Try Lime
@@ -752,8 +747,6 @@ https://stream10.xdevel.com/video27s975955-2651/stream/playlist.m3u8
 https://stream.ets-sistemi.it:2020/hls/telea1-live/telea1-live.m3u8
 #EXTINF:0 group-title="Napoli",TEN
 https://streamcdnr9-7640f9b3494e4d1fb307f886e3b60402.msvdn.net/live/S41081260/ohLhSxDNpDNC/chunklist_b2099200.m3u8
-#EXTINF:0 group-title="Napoli",RTN Napoli
-https://rst2.saiuzwebnetwork.it:8081/saiuz-2/index.m3u8
 #EXTINF:0 group-title="Napoli",INTV
 https://stream10.xdevel.com/video0s979073-3290/stream/playlist.m3u8
 #EXTINF:0 group-title="Napoli",AquariousTV
