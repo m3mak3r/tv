@@ -465,8 +465,8 @@ https://load-balancer.azotosolutions.com/cdnedge35/potenza12/playlist.m3u8
 https://streamcdnm15-cb0b3a0b3ff844c895cb6b3b3857d250.msvdn.net/live/S63717959/byRasW9zKG7M/master.m3u8
 #EXTINF:0 group-title="Napoli",Antenna 3
 https://streamcdnm15-69d13b8719f84a4ab08d78fb55835c83.msvdn.net/live/S18560563/efjhfc0brANp/master.m3u8
-#EXTINF:0 group-title="Napoli",Milanow
-https://streamcdng18-4d8f8670a1d64cfeb09f6badc720133f.msvdn.net/live/S12411420/04D5839Y75DK/master.m3u8
+#EXTINF:0 group-title="Napoli",Top Calcio 24
+https://streamcdng18-9073d16bd4474fe1ab6625d551a686e9.msvdn.net/live/S30879279/dP3fXYZZlNUe/master.m3u8
 #EXTINF:0 group-title="Napoli",Canale 21
 https://ch21napoli-cdn.encoders.immergo.tv/1/streamPlaylist.m3u8
 #EXTINF:0 group-title="Napoli",Canale 21 Extra
@@ -747,10 +747,6 @@ https://stream10.xdevel.com/video27s975955-2651/stream/playlist.m3u8
 https://stream.ets-sistemi.it:2020/hls/telea1-live/telea1-live.m3u8
 #EXTINF:0 group-title="Napoli",TEN
 https://streamcdnr9-7640f9b3494e4d1fb307f886e3b60402.msvdn.net/live/S41081260/ohLhSxDNpDNC/chunklist_b2099200.m3u8
-#EXTINF:0 group-title="Napoli",INTV
-https://stream10.xdevel.com/video0s979073-3290/stream/playlist.m3u8
-#EXTINF:0 group-title="Napoli",AquariousTV
-https://stream10.xdevel.com/video0s979198-3366/stream/playlist.m3u8
 #EXTINF:0 group-title="Sky",Milan TV
 http://102.129.186.182:81/milan/index.m3u8
 #EXTINF:0 group-title="Sky",Inter TV
