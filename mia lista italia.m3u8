@@ -88,7 +88,7 @@ https://live03-col.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/manifest.mpd
 #EXTINF:-1 group-title="Mediaset",FOCUS
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://live03-col.msf.cdn.mediaset.net/live/ch-fu/fu-clr.isml/manifest.mpd
-#EXTINF:-1 group-title="Music",RTL 102.5 TV
+#EXTINF:-1 group-title="Radio",RTL 102.5 TV
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
 #EXTINF:-1 group-title="WBD IT",Discovery
 http://102.129.186.182:81/discovery/index.m3u8
@@ -171,27 +171,27 @@ https://live03-col.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/manifest.mpd
 https://live03-col.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/manifest.mpd
 #EXTINF:0 group-title="Vari",BOM Channel
 https://5f22d76e220e1.streamlock.net/canale6/canale6/master.m3u8
-#EXTINF:-1 group-title="Music",Deejay TV
+#EXTINF:-1 group-title="Radio",Deejay TV
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
-#EXTINF:-1 group-title="Music",RadioItalia TV
+#EXTINF:-1 group-title="Radio",RadioItalia TV
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8
 #EXTINF:-1 group-title="Vari",Canale Italia
 https://ovp-live.akamaized.net/ac115_live/canale1.smil/playlist.m3u8
-#EXTINF:-1 group-title="Music",Radionorba TV
+#EXTINF:-1 group-title="Radio",Radionorba TV
 https://stream12.xdevel.com/video0s975885-2349/stream/chunks_dvr.m3u8
-#EXTINF:-1 group-title="Music",RadioBruno TV
+#EXTINF:-1 group-title="Radio",RadioBruno TV
 https://stream10.xdevel.com/video1s975552-1585/stream/chunks.m3u8
 #EXTINF:-1 group-title="Rai",Rai Radio 2 Visual 202
 https://visualradiodue3-live.akamaized.net/hls/live/2034078/visualradiodue3/visualradiodue3/playlist.m3u8
-#EXTINF:-1 group-title="Music",Radio Kiss Kiss TV
+#EXTINF:-1 group-title="Radio",Radio Kiss Kiss TV
 https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8
-#EXTINF:-1 group-title="Music",Kiss Kiss Napoli
+#EXTINF:-1 group-title="Radio",Kiss Kiss Napoli
 https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Music",Radio Capital TV
+#EXTINF:-1 group-title="Radio",Radio Capital TV
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
-#EXTINF:-1 group-title="Music",M2O TV
+#EXTINF:-1 group-title="Radio",M2O TV
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 #EXTINF:-1 group-title="Mediaset",Radio Montecarlo TV
@@ -200,31 +200,31 @@ https://live03-col.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/manifest.mpd
 #EXTINF:-1 group-title="Mediaset",Virgin Radio TV
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
 https://live03-col.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/manifest.mpd
-#EXTINF:-1 group-title="Music",RADIOFRECCIA
+#EXTINF:-1 group-title="Radio",RADIOFRECCIA
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
-#EXTINF:-1 group-title="Music",RADIOZETA
+#EXTINF:-1 group-title="Radio",RADIOZETA
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
-#EXTINF:-1 group-title="Music",RTL 102.5 Traffic
+#EXTINF:-1 group-title="Radio",RTL 102.5 Traffic
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8
-#EXTINF:-1 group-title="Music",RTL 102.5 Disco
+#EXTINF:-1 group-title="Radio",RTL 102.5 Disco
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist_video.m3u8
-#EXTINF:-1 group-title="Music",RTL 102.5 Best
+#EXTINF:-1 group-title="Radio",RTL 102.5 Best
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
-#EXTINF:-1 group-title="Music",RTL 102.5 Napulè
+#EXTINF:-1 group-title="Radio",RTL 102.5 Napulè
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f9AhuwKlhnZ/playlist_video.m3u8
-#EXTINF:-1 group-title="Music",RTL 102.5 Caliente
+#EXTINF:-1 group-title="Radio",RTL 102.5 Caliente
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/playlist_video.m3u8
-#EXTINF:-1 group-title="Music",RTL 102.5 Bro&Sis
+#EXTINF:-1 group-title="Radio",RTL 102.5 Bro&Sis
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/playlist_video.m3u8
-#EXTINF:-1 group-title="Music",RDS Social TV
+#EXTINF:-1 group-title="Radio",RDS Social TV
 https://stream.rdstv.radio/index.m3u8
-#EXTINF:-1 group-title="Music",Music Box Hits
+#EXTINF:-1 group-title="Radio",Music Box Hits
 http://88.212.7.14/live/mb_hits/index.m3u8
-#EXTINF:-1 group-title="Music",Music Box Dance
+#EXTINF:-1 group-title="Radio",Music Box Dance
 http://88.212.7.14/live/mb_dance/index.m3u8
-#EXTINF:-1 group-title="Music",Music Box Classic
+#EXTINF:-1 group-title="Radio",Music Box Classic
 https://dash2.antik.sk/live/mb_classic/index.m3u8
-#EXTINF:-1 group-title="Music",Music Box Sexy
+#EXTINF:-1 group-title="Radio",Music Box Sexy
 http://88.212.7.14/live/mb_sexy/index.m3u8
 #EXTINF:0 group-title="News",BBC News
 https://dash4.antik.sk/live/test_bbc_world/playlist.m3u8
