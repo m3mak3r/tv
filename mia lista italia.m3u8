@@ -425,8 +425,8 @@ http://84.22.55.2:8032/play/s367
 http://84.22.55.2:8032/play/s368
 #EXTINF:0 group-title="triveneto",TV7 Triveneta
 http://84.22.55.2:8032/play/s369
-#EXTINF:0 group-title="Rai",Rai Italia SD
-http://181.209.105.115:2525/play/raiitalia/index.m3u8
+#EXTINF:0 group-title="Rai",Rai Italia
+http://186.148.196.250:81/play/a0ml/index.m3u8
 #EXTINF:0 group-title="Napoli",Calcio Napoli 24
 https://stream10.xdevel.com/video0s978967-3218/stream/chunks.m3u8
 #EXTINF:0 group-title="Napoli",111
@@ -589,28 +589,6 @@ https://64b16f23efbee.streamlock.net/teleambiente3/teleambiente3/playlist.m3u8
 https://5926fc9c7c5b2.streamlock.net/9114/9114/playlist.m3u8
 #EXTINF:0 group-title="Napoli",RTN Napoli
 https://rst2.saiuzwebnetwork.it:8081/saiuz-2/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Cinema Uno
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-uno/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Cinema Stories
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-due/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Cinema Collection
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-collection/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Cinema Family
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-family/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Cinema Action
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-action/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Cinema Suspense
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-suspense/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Cinema Drama
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Cinema Comedy
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Arte
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Sport Uno
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
-#EXTINF:0 group-title="Sky",Sky Sport Calcio
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-calcio/index.m3u8
 #EXTINF:0 group-title="Sky",Futbol RU 1 (Serie A)
 http://212.42.102.51:802/play/matchfutbol1hd
 #EXTINF:0 group-title="Sky",Futbol RU 2
@@ -677,6 +655,8 @@ https://stream.ets-sistemi.it:2020/hls/rete7-live/rete7-live.m3u8
 https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u
 #EXTINF:0 group-title="Napoli",Rai Radio 2 202
 https://visualradiodue3-live.akamaized.net/hls/live/2034078/visualradiodue3/visualradiodue3/playlist.m3u8
+#EXTINF:0 group-title="Napoli",RTN Napoli
+https://rst2.saiuzwebnetwork.it:8081/saiuz-2/index.m3u8
 #EXTINF:0 group-title="Napoli",87 TV
 https://www.87tv.it/hls/vmix/720p/index.m3u8
 #EXTINF:0 group-title="Napoli",TV7 News
