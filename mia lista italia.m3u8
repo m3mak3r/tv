@@ -587,8 +587,6 @@ https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8
 https://64b16f23efbee.streamlock.net/teleambiente3/teleambiente3/playlist.m3u8
 #EXTINF:0 group-title="Napoli",Sulmona
 https://5926fc9c7c5b2.streamlock.net/9114/9114/playlist.m3u8
-#EXTINF:0 group-title="Napoli",RTN Napoli
-https://rst2.saiuzwebnetwork.it:8081/saiuz-2/index.m3u8
 #EXTINF:0 group-title="Sky",Futbol RU 1 (Serie A)
 http://212.42.102.51:802/play/matchfutbol1hd
 #EXTINF:0 group-title="Sky",Futbol RU 2
@@ -643,6 +641,8 @@ https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/playlist/amg0
 https://59d7d6f47d7fc.streamlock.net/italia2/italia2/chunklist_w827657161.m3u8
 #EXTINF:0 group-title="Napoli",7Gold Telepadova
 http://84.22.55.2:8032/play/s364
+#EXTINF:0 group-title="Napoli",L'Altro Corriere
+https://streamcdng7-52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/master.m3u8
 #EXTINF:0 group-title="Napoli",LaccoAmenoTV
 https://rst5.saiuzwebnetwork.it:3528/hybrid/play.m3u8
 #EXTINF:0 group-title="Napoli",Canale 82
@@ -667,8 +667,6 @@ https://load-balancer.azotosolutions.com/cdnedge34/trylaim/playlist.m3u8
 https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
 #EXTINF:0 group-title="Napoli",GS Channel
 https://rst1.saiuzwebnetwork.it:2020/hls/tvgschannel/tvgschannel.m3u8
-#EXTINF:0,L'Altro Corriere
-https://streamcdng7-52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/master.m3u8
 #EXTINF:0 group-title="Napoli",napoletano style
 https://64b16f23efbee.streamlock.net/napoletanostyle/napoletanostyle/index.m3u8
 #EXTINF:0 group-title="Napoli",Core TV
