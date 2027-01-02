@@ -721,6 +721,10 @@ https://media2.streambrothers.com:1936/8160-1/8160-1/main_stream.m3u8
 https://stream10.xdevel.com/video29s975955-2653/stream/playlist.m3u8
 #EXTINF:0 group-title="Napoli",TEN
 https://streamcdnr9-7640f9b3494e4d1fb307f886e3b60402.msvdn.net/live/S41081260/ohLhSxDNpDNC/chunklist_b2099200.m3u8
+#EXTINF:0 group-title="Napoli",244
+https://load-balancer.azotosolutions.com/cdnedge35/hashtagtv2.stream/playlist.m3u8
+#EXTINF:0 group-title="Napoli",Friuli24
+https://585b674743bbb.streamlock.net/9080/9080/playlist.m3u8
 #EXTINF:0 group-title="Sky",Milan TV
 http://102.129.186.182:81/milan/index.m3u8
 #EXTINF:0 group-title="Sky",Inter TV
